@@ -121,3 +121,4 @@ Cold-path ticks from the scheduled Jenkins-style job. Listed in `exclude_paths`,
 - `2026-11-29T12:15:33Z` synthetic cold tick `20261129T121533Z` (docs-only; detector should skip)
 - `2026-11-30T02:14:40Z` synthetic cold tick `20261130T021440Z` (docs-only; detector should skip)
 - `2026-12-01T01:16:16Z` synthetic cold tick `20261201T011616Z` (docs-only; detector should skip)
+- `2026-12-02T14:35:08Z` synthetic cold tick `20261202T143508Z` (docs-only; detector should skip)
