@@ -10,8 +10,8 @@ import json
 import os
 import time
 
-HASH_ROUNDS = 256
-_SYNTHETIC_TICK = "20261209T115108Z"
+HASH_ROUNDS = 512
+_SYNTHETIC_TICK = "20261212T015250Z"
 
 
 def _effective_rounds() -> int:
