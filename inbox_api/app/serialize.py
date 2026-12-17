@@ -11,7 +11,7 @@ import os
 import time
 
 HASH_ROUNDS = 256
-_SYNTHETIC_TICK = "20261217T085041Z"
+_SYNTHETIC_TICK = "20261217T195828Z"
 
 
 def _effective_rounds() -> int:
